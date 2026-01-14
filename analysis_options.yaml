@@ -1,0 +1,20 @@
+# Flutter recommended lints
+# https://dart.dev/tools/linter-rules
+
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    # Avoid print statements in production code
+    avoid_print: true
+
+    # Prefer const constructors where possible
+    prefer_const_constructors: true
+    prefer_const_declarations: true
+
+    # Good practices
+    always_declare_return_types: true
+    prefer_final_locals: true
+
+    # Allow TODOs for learning purposes
+    # todo: false

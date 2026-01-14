@@ -1,0 +1,30 @@
+name: study_companion
+description: A Patient-Reported Outcomes collection app for clinical research studies.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management - allows ViewModels to notify widgets of changes
+  provider: ^6.1.2
+
+  # Local storage - saves settings to device storage
+  shared_preferences: ^2.3.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+
+  # Uncomment when you add assets:
+  # assets:
+  #   - assets/images/
+  #   - assets/icons/
